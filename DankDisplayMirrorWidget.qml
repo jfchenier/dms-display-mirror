@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -385,7 +386,7 @@ PluginComponent {
     horizontalBarPill: Component {
         Row {
             spacing: Theme.spacingXS
-            DankIcon {
+            DIcon {
                 name: "screen_share"
                 size: Theme.iconSize - 6
                 color: root.hasActiveMirrors ? Theme.primary : Theme.surfaceVariantText
@@ -405,7 +406,7 @@ PluginComponent {
     verticalBarPill: Component {
         Column {
             spacing: Theme.spacingXS
-            DankIcon {
+            DIcon {
                 name: "screen_share"
                 size: Theme.iconSize - 6
                 color: root.hasActiveMirrors ? Theme.primary : Theme.surfaceVariantText
@@ -449,7 +450,7 @@ PluginComponent {
             }
 
             // Refresh button
-            DankButton {
+            DButton {
                 width: parent.width
                 text: "Refresh Monitors"
                 iconName: "refresh"
@@ -480,7 +481,7 @@ PluginComponent {
                         spacing: Theme.spacingM
                         width: parent.width
 
-                        DankIcon {
+                        DIcon {
                             name: "warning"
                             size: Theme.iconSize
                             color: Theme.error
@@ -525,7 +526,7 @@ PluginComponent {
                     anchors.centerIn: parent
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: "sync"
                         size: Theme.iconSize
                         color: Theme.primary
@@ -581,7 +582,7 @@ PluginComponent {
                             anchors.margins: Theme.spacingM
                             spacing: Theme.spacingM
 
-                            DankIcon {
+                            DIcon {
                                 name: "screen_share"
                                 size: Theme.iconSize
                                 color: Theme.primary
@@ -613,7 +614,7 @@ PluginComponent {
                                 }
                             }
 
-                            DankButton {
+                            DButton {
                                 text: "Stop"
                                 iconName: "stop"
                                 onClicked: root.stopMirror(modelData)
@@ -645,7 +646,7 @@ PluginComponent {
                     wheel.accepted = true
                 }
 
-                DankFlickable {
+                DFlickable {
                     id: displayFlickable
                     anchors.fill: parent
                     contentHeight: displayColumn.height
@@ -666,7 +667,7 @@ PluginComponent {
                                 anchors.centerIn: parent
                                 spacing: Theme.spacingS
 
-                                DankIcon {
+                                DIcon {
                                     name: root.monitors.length === 0 ? "monitor_off" : "check_circle"
                                     size: Theme.iconSize + 16
                                     color: Theme.surfaceVariantText
@@ -710,7 +711,7 @@ PluginComponent {
                                     anchors.margins: Theme.spacingM
                                     spacing: Theme.spacingM
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "monitor"
                                         size: Theme.iconSize
                                         color: Theme.primary
@@ -775,7 +776,7 @@ PluginComponent {
                     Row {
                         spacing: Theme.spacingM
 
-                        DankIcon {
+                        DIcon {
                             name: "error"
                             size: Theme.iconSize
                             color: Theme.warning || Theme.error
@@ -846,7 +847,7 @@ PluginComponent {
                     height: parent.height
                 }
 
-                DankButton {
+                DButton {
                     id: refreshButton
                     text: "Refresh"
                     iconName: "refresh"
@@ -859,7 +860,7 @@ PluginComponent {
                 }
             }
 
-            DankFlickable {
+            DFlickable {
                 id: contentFlickable
                 anchors.top: headerRow.bottom
                 anchors.left: parent.left
@@ -895,7 +896,7 @@ PluginComponent {
                             spacing: Theme.spacingM
                             width: parent.width
 
-                            DankIcon {
+                            DIcon {
                                 name: "warning"
                                 size: Theme.iconSize
                                 color: Theme.error
@@ -934,7 +935,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "sync"
                             size: Theme.iconSize
                             color: Theme.primary
@@ -994,7 +995,7 @@ PluginComponent {
                                 anchors.margins: Theme.spacingM
                                 spacing: Theme.spacingM
                                 
-                                DankIcon {
+                                DIcon {
                                     name: "screen_share"
                                     size: Theme.iconSize
                                     color: Theme.primary
@@ -1026,7 +1027,7 @@ PluginComponent {
                                     }
                                 }
                                 
-                                DankButton {
+                                DButton {
                                     id: stopButtonCCDetail
                                     text: "Stop"
                                     iconName: "stop"
@@ -1055,7 +1056,7 @@ PluginComponent {
                                 width: parent.width
                                 spacing: Theme.spacingM
                                 
-                                DankIcon {
+                                DIcon {
                                     name: "error"
                                     size: Theme.iconSize
                                     color: Theme.warning || Theme.error
@@ -1108,7 +1109,7 @@ PluginComponent {
                                 anchors.margins: Theme.spacingM
                                 spacing: Theme.spacingM
 
-                                DankIcon {
+                                DIcon {
                                     name: "monitor"
                                     size: Theme.iconSize + 8
                                     color: Theme.primary
@@ -1165,7 +1166,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: root.monitors.length === 0 ? "monitor_off" : "check_circle"
                             size: Theme.iconSize + 16
                             color: Theme.surfaceVariantText
