@@ -3,6 +3,7 @@
     "name": "Display Mirror",
     "description": "Mirror niri displays using wl-mirror from the control center and bar",
     "version": "1.0.0",
+    "requires_dms": ">=2.0.0",
     "author": "jfchenier",
     "icon": "screen_share",
     "type": "widget",
